@@ -1,4 +1,4 @@
-Telco Customer Churn Analysis. 
+# Telco Customer Churn Analysis. 
 Why do telecom customers leave, and what drives it. 
 Tools used: Excel, SQL, Python and Power BI
        Key findings:
